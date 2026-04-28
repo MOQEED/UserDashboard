@@ -1,0 +1,15 @@
+.card {
+    padding: 15px;
+    border-radius: 10px;
+    background: white;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .dark .card {
+    background: #1e293b;
+  }
+  
+  .card:hover {
+    transform: scale(1.05);
+  }

@@ -1,0 +1,28 @@
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+  }
+  
+  .container h2 {
+    margin-bottom: 15px;
+  }
+  
+  .container p {
+    margin-bottom: 8px;
+    font-size: 15px;
+  }
+  
+  button {
+    padding: 8px 12px;
+    background: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 15px;
+  }
+  
+  button:hover {
+    background: #4f46e5;
+  }
